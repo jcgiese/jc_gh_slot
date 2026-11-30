@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Muscle on JC&#39;s Slot Blog</title>
-    <link>http://localhost:64239/jc_gh_slot/tags/muscle/</link>
+    <link>https://jcgiese.github.io/jc_gh_slot/tags/muscle/</link>
     <description>Recent content in Muscle on JC&#39;s Slot Blog</description>
     <generator>Hugo</generator>
     <language>utf-8</language>
     <lastBuildDate>Sat, 20 Aug 2022 14:21:47 +0200</lastBuildDate>
-    <atom:link href="http://localhost:64239/jc_gh_slot/tags/muscle/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://jcgiese.github.io/jc_gh_slot/tags/muscle/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mustang et Camaro 1/24</title>
-      <link>http://localhost:64239/jc_gh_slot/2022/08/20/mustang-et-camaro-1/24/</link>
+      <link>https://jcgiese.github.io/jc_gh_slot/2022/08/20/mustang-et-camaro-1/24/</link>
       <pubDate>Sat, 20 Aug 2022 14:21:47 +0200</pubDate>
-      <guid>http://localhost:64239/jc_gh_slot/2022/08/20/mustang-et-camaro-1/24/</guid>
+      <guid>https://jcgiese.github.io/jc_gh_slot/2022/08/20/mustang-et-camaro-1/24/</guid>
       <description>&lt;p&gt;Mustang et Camaro 1/24 &lt;strong&gt;BRM&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
   </channel>

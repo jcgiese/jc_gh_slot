@@ -153,7 +153,7 @@
         </div>
         <div class="article-info profile-block">
             <div class="article-info-block">
-                320
+                321
                 <span></span>
             </div>
             <div class="article-info-block">
@@ -177,6 +177,194 @@
     <section id="main">
     
     
+
+<article class="article article-type-post" itemscope="" itemprop="blogPost">
+    <div class="article-inner">
+        
+        <a href="https://jcgiese.github.io/jc_gh_slot/2016/07/08/polor/" itemprop="url">
+            <img src="https://jcgiese.github.io/jc_gh_slot/banners/PoloR.jpg" class="article-banner">
+        
+        </a>
+
+        <header class="article-header">
+    <a href="https://jcgiese.github.io/jc_gh_slot/2016/07/08/polor/">
+    <h1 class="article-title" itemprop="name">
+        PoloR
+    </h1>
+    </a>
+    <div class="article-meta">
+
+        
+        <div class="article-date">
+            <i class="fa fa-calendar"></i>
+            <time datetime="2016-07-08 16:29:49 &#43;0200 CEST" itemprop="datePublished">2016-07-08</time>
+            &middot;
+            556
+            
+            &middot;
+            3
+            
+        </div>
+        
+        
+            
+            
+            <div class="article-category">
+                <i class="fa fa-folder"></i>
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/categories/rallye">Rallye</a>
+                
+                
+            </div>
+            
+        
+
+        
+            
+            
+            <div class="article-category">
+                <i class="fa fa-tags"></i>
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/tags/slot">slot</a>
+                &middot;
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/tags/scalextric">Scalextric</a>
+                &middot;
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/tags/vw">VW</a>
+                &middot;
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/tags/prepa">prepa</a>
+                &middot;
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/tags/3d">3d</a>
+                &middot;
+                
+                
+                <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/tags/rallye">rallye</a>
+                
+                
+            </div>
+            
+        
+    </div>
+</header>
+
+        <div class="article-entry" itemprop="articleBody">
+            <p>
+                La PoloR Scalextric
+            </p>
+            <p class="article-more-link">
+                <a href="https://jcgiese.github.io/jc_gh_slot/2016/07/08/polor/">
+                    
+                </a>
+            </p>
+        </div>
+        <footer class="article-footer">
+    <a
+        data-url="https://jcgiese.github.io/jc_gh_slot/2016/07/08/polor/"
+        data-id="b10b0f09e525a7b4a6b4cd59a9094f85"
+        class="article-share-link"
+    >
+        <i class="fa fa-share"></i>
+        
+    </a>
+
+    <script>
+        (function ($) {
+            
+            if (
+                typeof __SHARE_BUTTON_BINDED__ === "undefined" ||
+                !__SHARE_BUTTON_BINDED__
+            ) {
+                __SHARE_BUTTON_BINDED__ = true;
+            } else {
+                return;
+            }
+            $("body")
+                .on("click", function () {
+                    $(".article-share-box.on").removeClass("on");
+                })
+                .on("click", ".article-share-link", function (e) {
+                    e.stopPropagation();
+
+                    var $this = $(this),
+                        url = $this.attr("data-url"),
+                        encodedUrl = encodeURIComponent(url),
+                        id = "article-share-box-" + $this.attr("data-id"),
+                        offset = $this.offset(),
+                        box;
+
+                    if ($("#" + id).length) {
+                        box = $("#" + id);
+
+                        if (box.hasClass("on")) {
+                            box.removeClass("on");
+                            return;
+                        }
+                    } else {
+                        var html = [
+                            '<div id="' + id + '" class="article-share-box">',
+                            '<input class="article-share-input" value="' +
+                                url +
+                                '">',
+                            '<div class="article-share-links">',
+                            '<a href="https://twitter.com/intent/tweet?url=' +
+                                encodedUrl +
+                                '" class="fa fa-twitter article-share-twitter" target="_blank" title="Twitter"></a>',
+                            '<a href="https://www.facebook.com/sharer.php?u=' +
+                                encodedUrl +
+                                '" class="fa fa-facebook article-share-facebook" target="_blank" title="Facebook"></a>',
+                            '<a href="http://pinterest.com/pin/create/button/?url=' +
+                                encodedUrl +
+                                '" class="fa fa-pinterest article-share-pinterest" target="_blank" title="Pinterest"></a>',
+                            '<a href="https://plus.google.com/share?url=' +
+                                encodedUrl +
+                                '" class="fa fa-google article-share-google" target="_blank" title="Google+"></a>',
+                            "</div>",
+                            "</div>",
+                        ].join("");
+
+                        box = $(html);
+
+                        $("body").append(box);
+                    }
+
+                    $(".article-share-box.on").hide();
+
+                    box.css({
+                        top: offset.top + 25,
+                        left: offset.left,
+                    }).addClass("on");
+                })
+                .on("click", ".article-share-box", function (e) {
+                    e.stopPropagation();
+                })
+                .on("click", ".article-share-box-input", function () {
+                    $(this).select();
+                })
+                .on("click", ".article-share-box-link", function (e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    window.open(
+                        this.href,
+                        "article-share-box-window-" + Date.now(),
+                        "width=500,height=450",
+                    );
+                });
+        })(jQuery);
+    </script>
+</footer>
+
+    </div>
+</article>
 
 <article class="article article-type-post" itemscope="" itemprop="blogPost">
     <div class="article-inner">
@@ -3844,6 +4032,32 @@
             
             <li>
                 <div class="item-thumbnail">
+                    <a href="https://jcgiese.github.io/jc_gh_slot/2026/11/02/porsche-911-rsr-3.0-scaleauto/" class="thumbnail">
+                    
+                        <span style="background-image:url(https://jcgiese.github.io/jc_gh_slot/banners/Porsche_rsr_banner.jpg)" alt="JC&#39;s Slot Blog" class="thumbnail-image"></span>
+                    
+                    </a>
+                </div>
+                <div class="item-inner">
+                    
+                    
+                    <p class="item-category">
+                        
+                        <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/categories/open_gt">
+                        Open_GT
+                        </a>
+                    </p>
+                    
+                    
+                    <p class="item-title"><a href="https://jcgiese.github.io/jc_gh_slot/2026/11/02/porsche-911-rsr-3.0-scaleauto/" class="title">Porsche 911 RSR 3.0 Scaleauto</a></p>
+                    <p class="item-date">
+                        <time datetime="2026-11-02 10:40:09 &#43;0200 &#43;0200" itemprop="datePublished">2026-11-02</time>
+                    </p>
+                </div>
+            </li>
+            
+            <li>
+                <div class="item-thumbnail">
                     <a href="https://jcgiese.github.io/jc_gh_slot/2026/10/10/audi-r8-lms-slot.it-gt-master/" class="thumbnail">
                     
                         <span style="background-image:url(https://jcgiese.github.io/jc_gh_slot/banners/R8_slot-it_GT%20Master_banner.jpg)" alt="JC&#39;s Slot Blog" class="thumbnail-image"></span>
@@ -3916,32 +4130,6 @@
                     <p class="item-title"><a href="https://jcgiese.github.io/jc_gh_slot/2026/09/11/peugeot-306-maxi-avant-slot-et-205-src/" class="title">Peugeot 306 Maxi Avant Slot et 205 SRC</a></p>
                     <p class="item-date">
                         <time datetime="2026-09-11 16:29:49 &#43;0200 CEST" itemprop="datePublished">2026-09-11</time>
-                    </p>
-                </div>
-            </li>
-            
-            <li>
-                <div class="item-thumbnail">
-                    <a href="https://jcgiese.github.io/jc_gh_slot/2026/09/03/citro%C3%ABn-c2-scx/" class="thumbnail">
-                    
-                        <span style="background-image:url(https://jcgiese.github.io/jc_gh_slot/banners/C2_SCX_banner.jpg)" alt="JC&#39;s Slot Blog" class="thumbnail-image"></span>
-                    
-                    </a>
-                </div>
-                <div class="item-inner">
-                    
-                    
-                    <p class="item-category">
-                        
-                        <a class="article-category-link" href="https://jcgiese.github.io/jc_gh_slot/categories/rallye">
-                        Rallye
-                        </a>
-                    </p>
-                    
-                    
-                    <p class="item-title"><a href="https://jcgiese.github.io/jc_gh_slot/2026/09/03/citro%C3%ABn-c2-scx/" class="title">Citroën C2 SCX</a></p>
-                    <p class="item-date">
-                        <time datetime="2026-09-03 16:29:49 &#43;0200 CEST" itemprop="datePublished">2026-09-03</time>
                     </p>
                 </div>
             </li>
@@ -4100,7 +4288,7 @@
                 <a class="category-list-link" href="https://jcgiese.github.io/jc_gh_slot/categories/open_gt">
                     open_gt
                 </a>
-                <span class="category-list-count">79</span>
+                <span class="category-list-count">80</span>
             </li>
             
             <li class="category-list-item">
@@ -4917,7 +5105,7 @@
                 <a class="category-list-link" href="https://jcgiese.github.io/jc_gh_slot/tags/open_gt">
                     open_gt
                 </a>
-                <span class="category-list-count">91</span>
+                <span class="category-list-count">92</span>
             </li>
             
             <li class="category-list-item">
@@ -4981,7 +5169,7 @@
                 <a class="category-list-link" href="https://jcgiese.github.io/jc_gh_slot/tags/porsche">
                     porsche
                 </a>
-                <span class="category-list-count">36</span>
+                <span class="category-list-count">37</span>
             </li>
             
             <li class="category-list-item">
@@ -5093,7 +5281,7 @@
                 <a class="category-list-link" href="https://jcgiese.github.io/jc_gh_slot/tags/scaleauto">
                     scaleauto
                 </a>
-                <span class="category-list-count">32</span>
+                <span class="category-list-count">33</span>
             </li>
             
             <li class="category-list-item">
@@ -5149,7 +5337,7 @@
                 <a class="category-list-link" href="https://jcgiese.github.io/jc_gh_slot/tags/slot">
                     slot
                 </a>
-                <span class="category-list-count">319</span>
+                <span class="category-list-count">320</span>
             </li>
             
             <li class="category-list-item">

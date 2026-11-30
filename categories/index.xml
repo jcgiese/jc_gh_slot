@@ -2,150 +2,150 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories on JC&#39;s Slot Blog</title>
-    <link>https://jcgiese.github.io/jc_gh_slot/categories/</link>
+    <link>http://localhost:64239/jc_gh_slot/categories/</link>
     <description>Recent content in Categories on JC&#39;s Slot Blog</description>
     <generator>Hugo</generator>
     <language>utf-8</language>
-    <lastBuildDate>Thu, 01 Oct 2026 16:29:49 +0200</lastBuildDate>
-    <atom:link href="https://jcgiese.github.io/jc_gh_slot/categories/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 10 Oct 2026 14:21:47 +0200</lastBuildDate>
+    <atom:link href="http://localhost:64239/jc_gh_slot/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open_GT</title>
+      <link>http://localhost:64239/jc_gh_slot/categories/open_gt/</link>
+      <pubDate>Sat, 10 Oct 2026 14:21:47 +0200</pubDate>
+      <guid>http://localhost:64239/jc_gh_slot/categories/open_gt/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Rallye</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/rallye/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/rallye/</link>
       <pubDate>Thu, 01 Oct 2026 16:29:49 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/rallye/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/rallye/</guid>
       <description></description>
     </item>
     <item>
       <title>DTM</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/dtm/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/dtm/</link>
       <pubDate>Thu, 27 Aug 2026 11:26:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/dtm/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/dtm/</guid>
       <description></description>
     </item>
     <item>
       <title>Hypercar</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/hypercar/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/hypercar/</link>
       <pubDate>Fri, 03 Jul 2026 17:46:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/hypercar/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Open_GT</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/open_gt/</link>
-      <pubDate>Mon, 15 Jun 2026 14:21:47 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/open_gt/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/hypercar/</guid>
       <description></description>
     </item>
     <item>
       <title>Grp_C</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/grp_c/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/grp_c/</link>
       <pubDate>Wed, 20 May 2026 11:46:58 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/grp_c/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/grp_c/</guid>
       <description></description>
     </item>
     <item>
       <title>GT_Revoslot</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/gt_revoslot/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/gt_revoslot/</link>
       <pubDate>Fri, 15 May 2026 10:40:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/gt_revoslot/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/gt_revoslot/</guid>
       <description></description>
     </item>
     <item>
       <title>Classic</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/classic/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/classic/</link>
       <pubDate>Thu, 30 Apr 2026 11:46:58 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/classic/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/classic/</guid>
       <description></description>
     </item>
     <item>
       <title>Courses</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/courses/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/courses/</link>
       <pubDate>Sun, 15 Mar 2026 14:21:47 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/courses/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/courses/</guid>
       <description></description>
     </item>
     <item>
       <title>Présentation</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/pr%C3%A9sentation/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/pr%C3%A9sentation/</link>
       <pubDate>Sun, 22 Feb 2026 14:21:47 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/pr%C3%A9sentation/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/pr%C3%A9sentation/</guid>
       <description></description>
     </item>
     <item>
       <title>F1</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/f1/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/f1/</link>
       <pubDate>Sat, 21 Feb 2026 16:29:49 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/f1/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/f1/</guid>
       <description></description>
     </item>
     <item>
       <title>BTCC</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/btcc/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/btcc/</link>
       <pubDate>Wed, 18 Feb 2026 11:26:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/btcc/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/btcc/</guid>
       <description></description>
     </item>
     <item>
       <title>Grp_4</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/grp_4/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/grp_4/</link>
       <pubDate>Mon, 05 Jan 2026 14:21:47 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/grp_4/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/grp_4/</guid>
       <description></description>
     </item>
     <item>
       <title>GT1</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/gt1/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/gt1/</link>
       <pubDate>Wed, 17 Dec 2025 10:40:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/gt1/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/gt1/</guid>
       <description></description>
     </item>
     <item>
       <title>Muscle Cars</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/muscle-cars/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/muscle-cars/</link>
       <pubDate>Mon, 28 Jul 2025 11:46:58 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/muscle-cars/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/muscle-cars/</guid>
       <description></description>
     </item>
     <item>
       <title>Grp_5</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/grp_5/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/grp_5/</link>
       <pubDate>Sat, 26 Apr 2025 16:42:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/grp_5/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/grp_5/</guid>
       <description></description>
     </item>
     <item>
       <title>LMP</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/lmp/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/lmp/</link>
       <pubDate>Wed, 15 Jan 2025 17:46:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/lmp/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/lmp/</guid>
       <description></description>
     </item>
     <item>
       <title>Grp_2</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/grp_2/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/grp_2/</link>
       <pubDate>Fri, 09 Feb 2024 14:21:47 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/grp_2/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/grp_2/</guid>
       <description></description>
     </item>
     <item>
       <title>1/24</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/1/24/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/1/24/</link>
       <pubDate>Fri, 20 Oct 2023 14:21:47 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/1/24/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/1/24/</guid>
       <description></description>
     </item>
     <item>
       <title>Divers</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/divers/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/divers/</link>
       <pubDate>Sat, 13 Mar 2021 16:16:33 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/divers/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/divers/</guid>
       <description></description>
     </item>
     <item>
       <title>Megane</title>
-      <link>https://jcgiese.github.io/jc_gh_slot/categories/megane/</link>
+      <link>http://localhost:64239/jc_gh_slot/categories/megane/</link>
       <pubDate>Wed, 11 Oct 2017 11:50:09 +0200</pubDate>
-      <guid>https://jcgiese.github.io/jc_gh_slot/categories/megane/</guid>
+      <guid>http://localhost:64239/jc_gh_slot/categories/megane/</guid>
       <description></description>
     </item>
   </channel>
